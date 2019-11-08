@@ -22,4 +22,5 @@ In this project we will demostrate the following:
 1. [Initial application](https://github.com/kobi2294/OracleWeek2019/commit/a42fa8b77d422a52c822ee0b77c81c6ee6b3c5ae) - Created an empty application using the angular CLI: `ng new redux-pop-quiz`
 2. [Added Material Design](https://github.com/kobi2294/OracleWeek2019/commit/dea3a489c6ce8553b0d876ca2d8f229b1732d56e) - Added angular material using the cli: `ng add @angular/material`
 3. [Defined Custom Theme](https://github.com/kobi2294/OracleWeek2019/commit/ee30749186f2937f842760718a0974312aed606f) - Defined the theme palettes in partial `_common.scss `and generated the material styles in `styles.scss`
-4. Added CSS Variables
+4. [Tested the theme](https://github.com/kobi2294/OracleWeek2019/commit/4718c3e39b6c1ab8ebad8e11d57d08bd7db32acb) - Used some angular material components like icon and button to test the new theme
+5. Added CSS Variables
