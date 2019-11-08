@@ -1,2 +1,0 @@
-
-NgRx Demo
