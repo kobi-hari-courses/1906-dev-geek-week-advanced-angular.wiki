@@ -19,7 +19,7 @@ In this project we will demostrate the following:
 - Angular Material Version 8.2.3
 
 ## Commits
-1. Initial application
+1. [Initial application](https://github.com/kobi2294/OracleWeek2019/tree/a42fa8b77d422a52c822ee0b77c81c6ee6b3c5ae/projects/redux-pop-quiz) 
 2. Added Material Design
 3. Defined Custom Theme using the partial `_common.scss `and the main stylesheet `styles.scss`
 4. Added CSS Variables
