@@ -19,7 +19,7 @@ In this project we will demostrate the following:
 - Angular Material Version 8.2.3
 
 ## Commits
-1. [Initial application](https://github.com/kobi2294/OracleWeek2019/tree/a42fa8b77d422a52c822ee0b77c81c6ee6b3c5ae/projects/redux-pop-quiz) 
-2. Added Material Design
+1. [Initial application](https://github.com/kobi2294/OracleWeek2019/commit/a42fa8b77d422a52c822ee0b77c81c6ee6b3c5ae) - Created an empty application using the angular CLI: `ng new redux-pop-quiz`
+2. [Added Material Design](https://github.com/kobi2294/OracleWeek2019/commit/dea3a489c6ce8553b0d876ca2d8f229b1732d56e) - Added angular material using the cli: `ng add @angular/material`
 3. Defined Custom Theme using the partial `_common.scss `and the main stylesheet `styles.scss`
 4. Added CSS Variables
