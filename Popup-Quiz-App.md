@@ -25,3 +25,4 @@ In this project we will demostrate the following:
 4. [Tested the theme](https://github.com/kobi2294/OracleWeek2019/commit/4718c3e39b6c1ab8ebad8e11d57d08bd7db32acb) - Used some angular material components like icon and button to test the new theme
 5. [Applied Grid, Flex based layout](https://github.com/kobi2294/OracleWeek2019/commit/6111cb9814533865f492a9ecbfeab4f5f7c3084d) - Created layout where each element is either grid or flex for easier layout management
 6. [Added CSS Variables](https://github.com/kobi2294/OracleWeek2019/commit/08b690158f1c4518d5cf1f383190d133b13a7f04) - Added CSS Variables to the `styles.scss` file and tested some of them in the app component
+7. [Added Toolbar](https://github.com/kobi2294/OracleWeek2019/commit/824764f5605dfae1ec9aff39c56c4cb449b15eb9) - Added material toolbar with logo and caption
