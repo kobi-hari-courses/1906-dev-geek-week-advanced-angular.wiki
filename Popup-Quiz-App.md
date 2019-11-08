@@ -16,6 +16,7 @@ In this project we will demostrate the following:
 - Npm Version 6.11.3
 - Angular CLI Version 8.3.12
 - RxJS Version 6.4.0
+- Angular Material Version 8.2.3
 
 ## Commits
 1. Initial application
