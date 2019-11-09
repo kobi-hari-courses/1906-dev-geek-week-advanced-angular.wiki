@@ -22,6 +22,7 @@ In this project we will demostrate the following:
 | 6 | [CSS Variables](https://github.com/kobi2294/OracleWeek2019/commit/08b690158f1c4518d5cf1f383190d133b13a7f04) | Added CSS Variables to the `styles.scss` file and tested some of them in the app component |
 | 7 | [Toolbar](https://github.com/kobi2294/OracleWeek2019/commit/824764f5605dfae1ec9aff39c56c4cb449b15eb9) | Added material toolbar with logo and caption |
 | 8 | [Progress Component](https://github.com/kobi2294/OracleWeek2019/commit/ca24e67db944a5ab8bcd8a469bafe341edf73cd0) | Added progress component, that presents a list of indicators telling which questions were answered correctly, incorrectly or not at all |
+| 9 | [Question Component](https://github.com/kobi2294/OracleWeek2019/commit/f55a59c253e9c7efc0b04cd5de700e4912ba7f26) | Added question presenter component, that presents a question, a list of answers, and allow the user to pick one |
 
 ## Version Information
 |||
