@@ -11,15 +11,6 @@ In this project we will demostrate the following:
     - Defining the reducers
     - Defining Selectors for various aspects of the state
     - Consuming the state in the components
-## Version Information
-|||
-|---|---|
-| Node| 12.11.0 |
-| Npm | 6.11.3 |
-| Angular CLI | 8.3.12 |
-| RxJS | 6.4.0 |
-| Angular Material | 8.2.3 |
-
 ## Commits
 | # | Link | Description |
 |---|---|---|
@@ -31,3 +22,13 @@ In this project we will demostrate the following:
 | 6 | [CSS Variables](https://github.com/kobi2294/OracleWeek2019/commit/08b690158f1c4518d5cf1f383190d133b13a7f04) | Added CSS Variables to the `styles.scss` file and tested some of them in the app component |
 | 7 | [Toolbar](https://github.com/kobi2294/OracleWeek2019/commit/824764f5605dfae1ec9aff39c56c4cb449b15eb9) | Added material toolbar with logo and caption |
 | 8 | [Progress Component](https://github.com/kobi2294/OracleWeek2019/commit/ca24e67db944a5ab8bcd8a469bafe341edf73cd0) | Added progress component, that presents a list of indicators telling which questions were answered correctly, incorrectly or not at all |
+
+## Version Information
+|||
+|---|---|
+| Node| 12.11.0 |
+| Npm | 6.11.3 |
+| Angular CLI | 8.3.12 |
+| RxJS | 6.4.0 |
+| Angular Material | 8.2.3 |
+
