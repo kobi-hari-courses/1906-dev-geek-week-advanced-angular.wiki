@@ -26,3 +26,4 @@ In this project we will demostrate the following:
 5. [Applied Grid, Flex based layout](https://github.com/kobi2294/OracleWeek2019/commit/6111cb9814533865f492a9ecbfeab4f5f7c3084d) - Created layout where each element is either grid or flex for easier layout management
 6. [Added CSS Variables](https://github.com/kobi2294/OracleWeek2019/commit/08b690158f1c4518d5cf1f383190d133b13a7f04) - Added CSS Variables to the `styles.scss` file and tested some of them in the app component
 7. [Added Toolbar](https://github.com/kobi2294/OracleWeek2019/commit/824764f5605dfae1ec9aff39c56c4cb449b15eb9) - Added material toolbar with logo and caption
+8. [Progress Component](https://github.com/kobi2294/OracleWeek2019/commit/ca24e67db944a5ab8bcd8a469bafe341edf73cd0) - Added progress component, that presents a list of indicators telling which questions were answered correctly, incorrectly or not at all
